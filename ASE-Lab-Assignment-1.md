@@ -20,7 +20,7 @@ Created a board with 3 iterations and 5 issues related to hospital management . 
 
 **3. Create Wiki page. & 5. Summarize all steps in a wiki page.**
 
-I created a new wiki page  for the tutorial 1 assignment. 
+I created a new wiki page [ASE Lab Assignment 1](https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/wiki/ASE-Lab-Assignment-1)  for the tutorial 1 assignment. 
 
 **4.Create GitHub Account.**
 
