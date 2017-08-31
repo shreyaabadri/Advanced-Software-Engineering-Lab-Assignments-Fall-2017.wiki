@@ -14,10 +14,12 @@ Iteration 1
 Iteration 2
 Iteration 3
 
-**3. Create Wiki page. & 5. Summarize all steps in a wiki page  **
+**3. Create Wiki page. & 5. Summarize all steps in a wiki page.**
+
 I created a new wiki page **ASE Lab Assignment 1** for the tutorial 1 assignment.
 
 **4.Create GitHub Account.**
+
 A remote repository named **CS5551_shreyaasridhar_labassignments** was created and cloned to a local machine. Two directories named source and documentation was created in the local machine and synced to the remote Github.
 
 
