@@ -24,7 +24,7 @@ I created a new wiki page [ASE Lab Assignment 1](https://github.com/shreyaabadri
 
 **4.Create GitHub Account.**
 
-A remote repository named **CS5551_shreyaasridhar_labassignments** was created and cloned to a local machine. Two directories named source and documentation was created in the local machine and synced to the remote Github.
+A remote repository named **CS5551_shreyaasridhar_labassignments** was created and cloned to a local machine. Two directories named source and documentation was created in the local machine and pushed to the remote Github.
 
 
 
