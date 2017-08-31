@@ -2,11 +2,23 @@
 
 The class diagram shows the hospital management structure . Below is the link for the Class Diagram: 
 
-  ![Hospital Management CD](CS5551_shreyaasridhar_labassignments/documentation/Hospital Management CD.png)
+
 
 A person can either be a patient or an employee of the hospital and the hospital divides it's employees into different teams . The teams comprises of both doctors and other staff such as admin , reception , nurse , etc. Also each hospital has several wards in which zero or more patients are admitted. 
 
 **2. Create ZenHub Tool Account.**
+
+Created a board with 3 iterations and 5 issues related to hospital management . Below are the links : 
+Board
+Iteration 1
+Iteration 2
+Iteration 3
+
+**3. Create Wiki page. & 5. Summarize all steps in a wiki page  **
+I created a new wiki page **ASE Lab Assignment 1** for the tutorial 1 assignment.
+
+**4.Create GitHub Account.**
+A remote repository named **CS5551_shreyaasridhar_labassignments** was created and cloned to a local machine. Two directories named source and documentation was created in the local machine and synced to the remote Github.
 
 
 
