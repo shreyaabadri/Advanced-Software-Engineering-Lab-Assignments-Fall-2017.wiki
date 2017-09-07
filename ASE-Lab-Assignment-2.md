@@ -40,6 +40,8 @@ In Register page , I have provided to buttons - register and cancel. Here again 
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/register.png">
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/message.png">
+
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/register2.png">
 
 
