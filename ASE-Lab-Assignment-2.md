@@ -26,6 +26,10 @@ In the Login page, I have given the basic login and the values are stored in loc
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/login.png">
 
+The prompt for not entering the credentials and clicking on the login button.
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/message2.png">
+
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/login2.png">
 
 **B) Register:** Should have a form to take basic information from the user.
@@ -39,6 +43,8 @@ In Register page , I have provided to buttons - register and cancel. Here again 
 **Web Application for Register**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/register.png">
+
+The prompt for not entering values in the register fields and clicking on the Register button.
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/message.png">
 
