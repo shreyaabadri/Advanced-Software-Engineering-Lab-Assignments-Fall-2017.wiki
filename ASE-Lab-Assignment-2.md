@@ -76,3 +76,8 @@ Apart from these four pages,I also created a page named 'contact.html' to provid
 **Web Application for Contact**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/contact.png">
+
+**2. Code Quality: Check the quality of your code usingJavaScript Code Quality JSLint**
+
+**Answer:**
+
