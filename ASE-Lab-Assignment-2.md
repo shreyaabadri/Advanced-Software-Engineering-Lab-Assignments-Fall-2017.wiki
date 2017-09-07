@@ -52,6 +52,9 @@ In the Home page , the input value is taken to provide traffic information .Here
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/wf_home.png">
 
 **Web Application for Home**
+ In this page , I received different inputs each time. Once i received the map and the next time error was thrown.
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/home1.png">
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/home.png">
 
