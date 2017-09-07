@@ -1,4 +1,4 @@
-**Lab Assignment 2 **
+![wireframe login](CS5551_shreyaasridhar_labassignments\Lab_assignment_2\documentation\wf_login.png)**Lab Assignment 2 **
 **Question : **
 **Create Wireframes and a web application with at least 4pages making a good transition from one page to other.**
 **A) Login:** Create 2 buttons login, register. 
