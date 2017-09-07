@@ -1,7 +1,7 @@
-**Lab Assignment 2 **
+**Lab Assignment 2**
 
 
-**Question : **
+**Question :**
 
 
 **Create Wireframes and a web application with at least 4pages making a good transition from one page to other.**
@@ -29,7 +29,7 @@ On clicking Main, navigate to Main page.
 
 **Web Application for Register**
 
-**C)Home: **Home page should use any available external web service about map like traffic information at a Location. 
+**C)Home:**Home page should use any available external web service about map like traffic information at a Location. 
 
 **Wireframe for Home**
 
