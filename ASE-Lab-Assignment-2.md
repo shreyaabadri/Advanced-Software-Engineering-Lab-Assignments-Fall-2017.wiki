@@ -1,7 +1,7 @@
 **Lab Assignment 2**
 
 
-**Question :**
+**Question 1:**
 
 
 **Create Wireframes and a web application with at least 4pages making a good transition from one page to other.**
@@ -77,7 +77,13 @@ Apart from these four pages,I also created a page named 'contact.html' to provid
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/contact.png">
 
-**2. Code Quality: Check the quality of your code usingJavaScript Code Quality JSLint**
+
+**Question 2:**
+
+**Code Quality: Check the quality of your code usingJavaScript Code Quality JSLint**
 
 **Answer:**
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/jslint1.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_2/documentation/jslint2.png">
