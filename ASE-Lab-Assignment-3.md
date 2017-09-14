@@ -20,7 +20,7 @@ I created a Login Page which can be accessed through the 'index.html'. In this p
 * Reset - this resets the email and password values in login form
 * Sign in with Facebook - takes you to the Facebook Login page
 
-**WIREFRAME FOR LOGIN PAGE **
+**WIREFRAME FOR LOGIN PAGE**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/wf_login.png" >
 
