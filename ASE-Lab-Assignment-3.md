@@ -8,6 +8,8 @@
 
 Create Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn,Yahoo, Twitter, Instagram, etc.)
 
+**Answer :**
+
 In this Assignment , I have created a **Login page** which performs the usual login and register operations and as well as the Facebook Login. I created a Facebook API key and using Oauth 2 authorization I created a Facebook Login. 
 
 **LOGIN PAGE**
@@ -41,6 +43,8 @@ Create a Mashup application using the following Two Web Services
 2.Google Translate API or the Yandex Translate API 
 
 The application should take a search keyword as input data and display top trending video for the keyword using Youtube Data API and convert the keyword text to any of the languages(Hindi/Spanish/Arabic) using the Google Translate API/Yandex Translate API.
+
+**Answer :**
 
 After Login Page creation , I created a Mashup Page which provides videos and translates the Search Keyword entered. 
 In this page , I created 3 buttons : 
