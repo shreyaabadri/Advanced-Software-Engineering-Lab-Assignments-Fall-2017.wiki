@@ -20,6 +20,19 @@ I created a Login Page which can be accessed through the 'index.html'. In this p
 * Reset - this resets the email and password values in login form
 * Sign in with Facebook - takes you to the Facebook Login page
 
+**WIREFRAME FOR LOGIN PAGE **
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/wf_login.png" >
+
+**WEB APPLICATION FOR LOGIN PAGE**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/login%20page.png">
+
+**VALIDATIONS DONE ON LOGIN PAGE**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/login%20validation.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/password%20mismatch.png">
 
 **REGISTER**
 
@@ -28,10 +41,25 @@ In this register form , I have provided the usual user registration and the valu
 * Register - if successful takes you to the Login form.
 * Cancel - returns back to the login form.
 
+**WIREFRAME FOR REGISTER**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/wf_register.png">
+
+**WEB APPLICATION FOR REGISTER**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/register%20details.png">
+
 **FACEBOOK LOGIN**
 
 This page connects you to the Mashup page with Facebook credentials if successful login . Otherwise throws error prompts. 
 
+**WIREFRAME FOR FACEBOOK LOGIN**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/wf_fb_login.png">
+
+**WEB APPLICATION FOR FACEBOOK LOGIN**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/fb%20login.png">
 
 
 **Question 2 : Client Side Mash Up**
@@ -55,5 +83,18 @@ In this page , I created 3 buttons :
 
 I created a Youtube API key and Yandex Translate API key to enable both the Search and translate button . Apart from this , I added the **Facebook User Image** to the Mashup Page which is located on the top-right corner. 
 
+**WIREFRAME FOR MASHUP PAGE**
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/wf_mashup.png">
 
+**WEB APPLICATION FOR MASHUP PAGE**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/mashup%20page.png">
+
+This is the output for search and translate options used in this assignment. 
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/search%20output.png">
+
+**Sign Out** button in the MashUp page which is used to return back to Login page .
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/Sign%20out.png">
