@@ -4,7 +4,7 @@
 
 **Class ID : 37**
 
-**Question 1 : OAuth Login & Registration**
+## **Question 1 : OAuth Login & Registration**
 
 Create Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn,Yahoo, Twitter, Instagram, etc.)
 
@@ -34,6 +34,7 @@ I created a Login Page which can be accessed through the 'index.html'. In this p
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/password%20mismatch.png">
 
+
 **REGISTER**
 
 In this register form , I have provided the usual user registration and the values are stored .In this page there are 2 buttons : 
@@ -49,6 +50,7 @@ In this register form , I have provided the usual user registration and the valu
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/register%20details.png">
 
+
 **FACEBOOK LOGIN**
 
 This page connects you to the Mashup page with Facebook credentials if successful login . Otherwise throws error prompts. 
@@ -62,7 +64,7 @@ This page connects you to the Mashup page with Facebook credentials if successfu
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_3/Documentation/fb%20login.png">
 
 
-**Question 2 : Client Side Mash Up**
+## **Question 2 : Client Side Mash Up**
 
 Create a Mashup application using the following Two Web Services 
 
