@@ -1,10 +1,10 @@
 # ADVANCED SOFTWARE ENGINEERING 
 
-**Name : SHREYAA SRIDHAR**
+**Name     : SHREYAA SRIDHAR**
 
 **Class ID : 37**
 
-### Question 1:Login and Registration
+### Question 1: Login and Registration
 
 The application must have a sign up and login page. Successful login must take the user to the application interaction page
 
