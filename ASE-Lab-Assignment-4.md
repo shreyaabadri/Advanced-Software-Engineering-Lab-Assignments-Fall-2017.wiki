@@ -44,7 +44,7 @@ Also , if you click on 'Create here to join' then it directs you to register pag
 
 **Android Application for Login Page**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/login.png" height="750" width="500">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/login.png" height="750" width="480">
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/login%20validation.png">
 
