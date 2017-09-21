@@ -38,6 +38,12 @@ In the Login page , I have created 2 buttons :
 
 Also , if you click on 'Create here to join' then it directs you to register page .I have provided few validations for the Email and password fields .
 
+**Wireframe for Login Page**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/wf_Login.png">
+
+**Android Application for Login Page**
+
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/login.png">
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/login%20validation.png">
@@ -51,6 +57,12 @@ In Register Page, I have taken Name , Email and Password as values. Here there i
 
 Also , If you click on 'Already a member ? Login' you will be directed to the Login Page . In addition to this , I have added few validations for the input fields.
 
+**Wireframe for Register Page**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/wf_register.png">
+
+**Android Application for Register Page**
+
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/register.png">
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/register%20validation.png">
@@ -63,6 +75,14 @@ Also , If you click on 'Already a member ? Login' you will be directed to the Lo
 In the Main Page , I have given a button which helps you to upload image and another to retrieve information  , this is then used to retrieve what is the image and then its details or content in Wikipedia page. 
 
 On opening the app , you can notice the two red circles which indicates my application **'lab4'**
+
+**Wireframe for Main Page**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/wf_main_1.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/wf_main_2.png">
+
+**Android Application for Main Page**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/application.png">
 
