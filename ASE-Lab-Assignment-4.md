@@ -24,6 +24,8 @@ For Oauth 2.0 , I have used Facebook Sign in for the user to be able to login an
 
 The **Clarifai API** for image recognition to establish the content related to the image.
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/clarifai%20concept.png">
+
 **LOGIN PAGE**
 
 In the Login page , I have created 2 buttons : 
@@ -34,7 +36,12 @@ In the Login page , I have created 2 buttons :
 
 Also , if you click on 'Create here to join' then it directs you to register page .I have provided few validations for the Email and password fields .
 
- 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/login.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/login%20validation.png">
+
+ <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/login%20validation%202.png">
+
 
 **REGISTER PAGE**
 
@@ -42,12 +49,25 @@ In Register Page, I have taken Name , Email and Password as values. Here there i
 
 Also , If you click on 'Already a member ? Login' you will be directed to the Login Page . In addition to this , I have added few validations for the input fields.
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/register.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/register%20validation.png">
+
 
 
 **MAIN PAGE**
 
 
 In the Main Page , I have given one button which helps you to upload image , this is then used to retrieve what is the image and then its details or content in Wikipedia page. 
+
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/application.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/clarifai%202.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/clarifai.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/content.png">
 
 
 
