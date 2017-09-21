@@ -22,7 +22,7 @@ In this assignment, I have used **Facebook API** and **Clarifai API** .
 
 For Oauth 2.0 , I have used Facebook Sign in for the user to be able to login and access the Main page . Apart from Facebook login , I have also used normal login and register operations. 
 
-The **Clarifai API** for image recognition to establish the content related to the image.
+The **Clarifai API** for image recognition to establish the content related to the image.The below diagram explains how the content is retrieved using Clarifai.
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/clarifai%20concept.png">
 
@@ -58,14 +58,21 @@ Also , If you click on 'Already a member ? Login' you will be directed to the Lo
 **MAIN PAGE**
 
 
-In the Main Page , I have given one button which helps you to upload image , this is then used to retrieve what is the image and then its details or content in Wikipedia page. 
+In the Main Page , I have given a button which helps you to upload image and another to retrieve information  , this is then used to retrieve what is the image and then its details or content in Wikipedia page. 
 
+On opening the app , you can notice the two red circles which indicates my application **'lab4'**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/application.png">
 
+This Page on clicking on Upload button , allows you to select an image , which is then used for prediction. 
+
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/clarifai%202.png">
 
+Now the image is taken for prediction and the image is identified and displayed on this page.
+
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/clarifai.png">
+
+Finally , On clicking the Info button you receive the Information on the image.
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/content.png">
 
