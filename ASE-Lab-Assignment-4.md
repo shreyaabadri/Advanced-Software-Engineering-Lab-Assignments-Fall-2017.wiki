@@ -26,7 +26,7 @@ For Oauth 2.0 , I have used Facebook Sign in for the user to be able to login an
 
 The **Clarifai API** for image recognition to establish the content related to the image.The below diagram explains how the content is retrieved using Clarifai.
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/clarifai%20concept.png" height="50%" width="50%>
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_4/Documentation/clarifai%20concept.png" height="50" width="50">
 
 **LOGIN PAGE**
 
