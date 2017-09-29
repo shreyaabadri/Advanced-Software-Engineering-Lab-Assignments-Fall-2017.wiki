@@ -59,8 +59,8 @@ In the Home page , there are 3 buttons - CAMERA , UPLOAD and PREDICT IMAGE.
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/home%20page.png" height="700" width="480">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/clarifai%20predictions.png" height="700" width="480">
-
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/prediction.png" height="700" width="480">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/clarifai%20predictions.png" height="700" width="480">
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/Store%20locator.png" height="700" width="480">
