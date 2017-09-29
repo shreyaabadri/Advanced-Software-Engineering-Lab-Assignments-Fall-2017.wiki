@@ -18,11 +18,15 @@
 
 In this assignment , I have used Clarifai API and Best Buy API to predict an image and provide nearby store locations where they sell that product.
 
+
+[Source Code](https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/tree/master/Lab_assignment_5/Source)
+
+
 **LAUNCH PAGE** 
 
 In the Launch page,  I created a button 'Click Here' which takes you to the Login page.
  
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/launch%20page.png" >
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/launch%20page.png" height="700" width="480">
 
 **LOGIN PAGE**
  
