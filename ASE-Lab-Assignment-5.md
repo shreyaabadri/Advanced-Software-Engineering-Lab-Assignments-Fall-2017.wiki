@@ -22,7 +22,7 @@ In this assignment , I have used Clarifai API and Best Buy API to predict an ima
 
 In the Launch page,  I created a button 'Click Here' which takes you to the Login page.
  
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/launch%20page.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/launch%20page.png" >
 
 **LOGIN PAGE**
  
