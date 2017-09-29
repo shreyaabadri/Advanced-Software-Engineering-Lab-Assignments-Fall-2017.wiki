@@ -16,5 +16,44 @@
 
 ### Answer :
 
-In this assignment , I have created 
+In this assignment , I have used Clarifai API and Best Buy API to predict an image and provide nearby store locations where they sell that product.
+
+**LAUNCH PAGE** 
+
+In the Launch page,  I created a button 'Click Here' which takes you to the Login page.
  
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/launch%20page.png">
+
+**LOGIN PAGE**
+ 
+In the Login Page , I created a basic login with validations and two buttons - LOGIN and REGISTER. If successful login then it takes you to the Home Page . Register button directs to the Register Page.
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/login.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/lgin%20validations.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/login%20validation%202.png">
+
+**REGISTER PAGE** 
+
+In the Register Page , I created a basic Register options to take the values and a button REGISTER , if successful redirects you to the Login page.
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/register.png">
+
+**HOME PAGE**
+
+In the Home page , there are 3 buttons - CAMERA , UPLOAD and PREDICT IMAGE. 
+
+* CAMERA : Allows you to capture image.
+
+* UPLOAD : Takes the image in the Gallery.
+
+* PREDICT IMAGE : Uses Clarifai API to make predictions on the image. 
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/home%20page.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/clarifai%20predictions.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/prediction.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/Store%20locator.png">
