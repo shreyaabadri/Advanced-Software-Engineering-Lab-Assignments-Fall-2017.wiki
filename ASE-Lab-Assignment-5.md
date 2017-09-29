@@ -28,21 +28,24 @@ In the Launch page,  I created a button 'Click Here' which takes you to the Logi
  
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/launch%20page.png" height="700" width="480">
 
+
 **LOGIN PAGE**
  
 In the Login Page , I created a basic login with validations and two buttons - LOGIN and REGISTER. If successful login then it takes you to the Home Page . Register button directs to the Register Page.
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/login.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/login.png" height="700" width="480">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/lgin%20validations.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/lgin%20validations.png" height="700" width="480">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/login%20validation%202.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/login%20validation%202.png" height="700" width="480">
+
 
 **REGISTER PAGE** 
 
 In the Register Page , I created a basic Register options to take the values and a button REGISTER , if successful redirects you to the Login page.
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/register.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/register.png" height="700" width="480">
+
 
 **HOME PAGE**
 
@@ -54,10 +57,10 @@ In the Home page , there are 3 buttons - CAMERA , UPLOAD and PREDICT IMAGE.
 
 * PREDICT IMAGE : Uses Clarifai API to make predictions on the image. 
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/home%20page.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/home%20page.png" height="700" width="480">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/clarifai%20predictions.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/clarifai%20predictions.png" height="700" width="480">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/prediction.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/prediction.png" height="700" width="480">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/Store%20locator.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_5/Documentation/Store%20locator.png" height="700" width="480">
