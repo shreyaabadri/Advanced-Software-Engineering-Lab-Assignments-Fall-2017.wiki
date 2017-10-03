@@ -4,15 +4,15 @@
 
 **Class ID : 37**
 
-### Question :
+## Question :
 
 **Complete the following tasks with Ionic Framework:**
 
-**1.Create an ionic application with a Home page having Mashup of at least 2 Web Services. One of them should be from the list of knowledge services and they should be different from the two services you used in your Lab 3 assignment. Application should have good UI/UX.**
+**1. Create an ionic application with a Home page having Mashup of at least 2 Web Services. One of them should be from the list of knowledge services and they should be different from the two services you used in your Lab 3 assignment. Application should have good UI/UX.**
 
-**2.Write at least 3 unit test cases related to your application.**
+**2. Write at least 3 unit test cases related to your application.**
 
-### Answer :
+## Answer :
 
 In Lab Assignment 3 , I used Yandex Translate API and Youtube API to create a Mashup Page .
 
