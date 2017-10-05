@@ -96,6 +96,14 @@ In this page , I have used Google text to speech API and Sentiment Analysis API 
 
 I have taken a test case and done unit testing using karma.
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/karma%20.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/karma2.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/karma%20connected.png">
+
+
+
 
 
 
