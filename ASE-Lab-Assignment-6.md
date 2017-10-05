@@ -35,9 +35,9 @@ In the Launch page, I have used side menu while generating the ionic app.I have 
 
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_welcome.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_welcome.png" height="700" width="480">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_menu.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_menu.png" height="700" width="480">
 
 
 ### LOGIN PAGE 
@@ -48,9 +48,11 @@ In the Login Page, I have provided basic login page and validations on the login
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/login.png">
 
+
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_login.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_login.png"height="700" width="480">
+
 
 ### REGISTER PAGE 
 
@@ -60,23 +62,30 @@ In the register page I have taken basic register operations and values are store
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/register.png">
 
+
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_register.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_register.png" height="700" width="480">
+
 
 ### MASHUP PAGE 
 
-In this page , I have used Google text to speech API and Sentiment Analysis API to convert the search key to speech and analyze it . Here I have created two buttons to perform both operations sepatately. 
+In this page , I have used Google text to speech API and Sentiment Analysis API to convert the search key to speech and analyze it . Here I have created two buttons to perform both operations separately. 
 
 **Website view**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/mashup.png">
 
+
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/mashup%202.png">
+
 
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_mashup.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_mashup.png" height="700" width="480">
+
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_mashup_2.png" height="700" width="480">
 
 
 
