@@ -51,7 +51,7 @@ In the Login Page, I have provided basic login page and validations on the login
 
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_login.png"height="700" width="480">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_6/Documentation/android_login.png" height="700" width="480">
 
 
 ### REGISTER PAGE 
