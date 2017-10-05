@@ -16,11 +16,11 @@
 
 In Lab Assignment 3 , I used Yandex Translate API and Youtube API to create a Mashup Page .
 
-In this Assignment , I have used the Google Text-to-Speech API and Google Knowledge Graph API. Here I have provided a search field which is taken as input. 
+In this Assignment , I have used the Google Text-to-Speech API and UClassify API. Here I have provided a search field which is taken as input. 
 
 * **Google Text-to-Speech API -** Output is given by saying out loud the input search.
 
-* **Google Knowledge Graph API -** Output is given as images for the search keyword.
+* **UClassify API -** Output predicts the sentiment score and type.
 
 ### LOGIN PAGE 
 
