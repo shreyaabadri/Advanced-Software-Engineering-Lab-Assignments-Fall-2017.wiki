@@ -14,6 +14,10 @@
 
 ## Answer :
 
+
+[Source Code ](https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/tree/master/Lab_assignment_6/Source/lab6)
+
+
 In Lab Assignment 3 , I used Yandex Translate API and Youtube API to create a Mashup Page .
 
 In this Assignment , I have used the Google Text-to-Speech API and UClassify API. Here I have provided a search field which is taken as input. 
