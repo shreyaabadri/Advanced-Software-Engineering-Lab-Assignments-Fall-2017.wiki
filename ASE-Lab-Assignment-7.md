@@ -28,7 +28,7 @@ In this Assignment , I have used Social plugins - Facebook and Google API's to a
 
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20launch.png" height="700" width="480">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20launch.png" height="500" width="350">
 
 **SIDE MENU**
 
@@ -44,6 +44,7 @@ In this Assignment , I have used Social plugins - Facebook and Google API's to a
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/cordova%20command.PNG">
 
+
 **Website view**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login.png">
@@ -56,9 +57,9 @@ In this Assignment , I have used Social plugins - Facebook and Google API's to a
 
 In android I have shown Google Oauth implementation.
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20login.png" height="700" width="480">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20login.png" height="500" width="350">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20google%20sign%20in.png" height="700" width="480">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20google%20sign%20in.png" height="500" width="350">
 
 **REGISTER PAGE**
 
@@ -70,7 +71,7 @@ In android I have shown Google Oauth implementation.
 
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20register.png" height="700" width="480">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20register.png" height="500" width="350">
 
 
 **MASHUP PAGE**
@@ -83,9 +84,9 @@ In android I have shown Google Oauth implementation.
 
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20mashup.png" height="700" width="480">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20mashup.png" height="500" width="350">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20mashup%203.png" height="700" width="480">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20mashup%203.png" height="500" width="350">
 
 
 ### YSLOW PERFORMANCE TESTING
