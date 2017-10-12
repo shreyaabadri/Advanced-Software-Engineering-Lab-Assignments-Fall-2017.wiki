@@ -24,19 +24,41 @@ In this Assignment , I have used Social plugins - Facebook and Google API's to a
 
 **Website view**
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/launch.png">
+
 **Android view**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20launch.png">
 
 **SIDE MENU**
 
 **Website view**
 
+
+
 **Android view**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20menu.png"> 
 
 **LOGIN PAGE**
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/cordova%20command.PNG">
+
 **Website view**
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login%202.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login%20fb.png">
+
 **Android view**
+
+In android I have shown Google Oauth implementation.
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20login.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20google%20sign%20in.png">
 
 **REGISTER PAGE**
 
@@ -44,10 +66,24 @@ In this Assignment , I have used Social plugins - Facebook and Google API's to a
 
 **Android view**
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20register.png">
+
 **MASHUP PAGE**
 
 **Website view**
 
 **Android view**
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20mashup.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20mashup%202.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20mashup%203.png">
+
+
 **YSLOW PERFORMANCE TESTING**
+
+LOGIN PAGE
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login%20grade.png">
+
