@@ -38,7 +38,7 @@ In this Assignment , I have used Social plugins - Facebook and Google API's to a
 
 **Android view**
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20menu.png" height="500" width="380"> 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20menu.png" height="500" width="350"> 
 
 **LOGIN PAGE**
 
