@@ -68,9 +68,16 @@ In android I have shown Google Oauth implementation.
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20register.png">
 
+
 **MASHUP PAGE**
 
 **Website view**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/mashup.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/mashup%202.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/mashup%203.png">
 
 **Android view**
 
@@ -87,3 +94,6 @@ LOGIN PAGE
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login%20grade.png">
 
+MASHUP PAGE 
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/mashup%20grade.png">
