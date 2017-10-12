@@ -34,7 +34,7 @@ In this Assignment , I have used Social plugins - Facebook and Google API's to a
 
 **Website view**
 
-
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/menu.png">
 
 **Android view**
 
