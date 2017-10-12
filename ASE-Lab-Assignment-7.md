@@ -64,6 +64,11 @@ In android I have shown Google Oauth implementation.
 
 **Website view**
 
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/register.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/register%202.png">
+
+
 **Android view**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20register.png">
@@ -88,12 +93,24 @@ In android I have shown Google Oauth implementation.
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/android%20mashup%203.png">
 
 
-**YSLOW PERFORMANCE TESTING**
+### YSLOW PERFORMANCE TESTING
 
-LOGIN PAGE
+**LAUNCH PAGE(Search.html)**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/search%20grade.png">
+
+**MENU PAGE**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/menu%20grade.png">
+
+**LOGIN PAGE**
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login%20grade.png">
 
-MASHUP PAGE 
+**REGISTER PAGE**
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/registration%20grade.png">
+
+**MASHUP PAGE** 
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/mashup%20grade.png">
