@@ -67,7 +67,7 @@ To initialize the cordova plugin ,I used the following command :
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login%202.png">
 
-<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login%20fb.png">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_7/Documentation/login%20facebook.png">
 
 
 **Android view**
