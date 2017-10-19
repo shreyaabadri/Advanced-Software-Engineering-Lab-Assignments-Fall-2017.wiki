@@ -19,10 +19,10 @@
 
 In this Assignment, I have used two API's - Edamam Nutrition Analysis API and Google Knowledge Graph API, to analyse a food search keyword and provide its calories and approximate weight.This is related to my project in where am using a Food API to obtain nutrition details.
 
-**Google Knowledge Graph Search API -** Takes in the search keyword and provides its image.
+* **Google Knowledge Graph Search API -** Takes in the search keyword and provides its image.
 
 
-**Edamam Nutritional Analysis API -** Provides Calories and approximate weight for the food.
+* **Edamam Nutritional Analysis API -** Provides Calories and approximate weight for the food.
 
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_8/Documentation/edamam.png">
