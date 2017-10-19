@@ -4,7 +4,7 @@
 
 **Class ID : 37**
 
-**Question : **
+**Question :**
 
 **1. Create a Private REST service that is Mashup of at least two public REST services suitable for your project.**
 **Explain how the web service would be useful for your project in the wiki page.**
