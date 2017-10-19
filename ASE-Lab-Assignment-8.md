@@ -21,24 +21,31 @@ In this Assignment, I have used two API's - Edamam Nutrition Analysis API and Go
 
 **Google Knowledge Graph Search API -** Takes in the search keyword and provides its image.
 
-<img src=" ">
 
 **Edamam Nutritional Analysis API -** Provides Calories and approximate weight for the food.
 
-<img src=" ">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_8/Documentation/edamam.png">
+
 
 **Running the server.js** 
 
-<img src=" ">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_8/Documentation/command.png">
+
 
 **LAUNCH PAGE** 
 
-<img src=" ">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_8/Documentation/home.png">
+
 
 **OUTPUT FOR MANGO KEYWORD**
 
-<img src=" ">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_8/Documentation/output%202.png">
+
 
 **OUTPUT FOR BANANA KEYWORD**
 
-<img src=" ">
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_8/Documentation/output1.png">
+
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_8/Documentation/json.png">
