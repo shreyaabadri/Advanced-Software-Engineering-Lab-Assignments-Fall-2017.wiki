@@ -8,7 +8,7 @@
 
 **1. Create REST services for CRUD operation in MongoDB for any one of the below mentioned usecases:**
 
-**i)Use YELP node js API to fetch the review/restaurant/business data from YELP.Yelp API for Node.js (https://github.com/olalonde/node-yelp)**
+**i)Use YELP node js API to fetch the review/restaurant/business data from YELP. Yelp API for Node.js (https://github.com/olalonde/node-yelp)**
 
 **ii)Use Four Square Api for getting the venues of particular location.**
 
