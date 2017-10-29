@@ -43,7 +43,7 @@ Later on launching the web application , upon initialization it displays the dat
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_9/Documentation/update%20and%20delete%20.png">
 
 
-UPDATE 
+**UPDATE** 
 
 Using this web application you can update a record in the database.
 
@@ -56,7 +56,8 @@ After updating it gets updated in database and in the web application.
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_9/Documentation/after%20update.png">
 
 
-DELETE
+
+**DELETE**
 
 Using this web application you can delete a record from the database.
 
