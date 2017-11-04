@@ -39,4 +39,26 @@ Then used the above API keys to create an android wear application.
 
 **Task 2:**
 
-[Link for lab9 Source Code](https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/tree/master/Lab_assignment_9/Source/lab9)
+[Link for lab8 Source Code](https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/tree/master/Lab_assignment_8/Source/lab9)
+
+
+Here I have used my lab assignment 8, where I have also calculated the calories of the search keyword and retrieved the image. 
+I have used two API's - Google Knowledge Graph Search API and Edamam API to retrieve image and produce calorie result. 
+
+I have deployed this app in **Heroku** . 
+
+<img src="
+
+<img src="
+
+<img src="
+
+<img src="
+
+<img src="
+
+<img src="
+
+<img src="
+
+<img src="
