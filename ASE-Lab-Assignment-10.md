@@ -12,7 +12,7 @@
 
 ### ANSWER
 
-**Task 1 : **
+**Task 1 :**
 
 
 [Link for lab10 Source Code](https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/tree/master/Lab_assignment_10/Source/lab10)
