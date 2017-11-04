@@ -48,17 +48,19 @@ I have used two API's - Google Knowledge Graph Search API and Edamam API to retr
 I have deployed this app in **Heroku** . 
 
 <img src="
+https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/commands%201.png">
 
-<img src="
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/commands%202.png">
 
-<img src="
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/commands%203.png">
 
-<img src="
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/commands%204.png">
 
-<img src="
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/commands%205.png">
 
-<img src="
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/dashboard%20heroku.png">
 
-<img src="
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/deployment%201.png">
 
-<img src="
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/deployment%202.png">
+
