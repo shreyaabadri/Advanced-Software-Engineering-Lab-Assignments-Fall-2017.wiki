@@ -67,6 +67,8 @@ The app was successfully deployed into Heroku.
 
 Output 
 
+https://fierce-wave-89551.herokuapp.com/ 
+
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/deployment%201.png">
 
 <img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/deployment%202.png">
