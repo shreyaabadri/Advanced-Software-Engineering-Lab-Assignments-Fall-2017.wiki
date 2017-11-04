@@ -12,4 +12,20 @@
 
 ### ANSWER
 
- 
+In this assignment, I have created a smart watch android application which counts calories. I have used NutritionIX API to find calories of the keyword. 
+
+First, created API key in NutritionIX.
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/nutritionix.png">
+
+Then used the above API keys to create an android wear application.
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/launch.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/keypad.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/enter.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/output.png">
+
+<img src="https://github.com/shreyaabadri/CS5551_shreyaasridhar_labassignments/blob/master/Lab_assignment_10/Documentation/json.png">
